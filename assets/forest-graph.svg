@@ -47,7 +47,7 @@
 
   <!-- Forest Telemetry / Metadata Right -->
   <text x="895" y="22" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10" fill="#6ee7b7" opacity="0.9">
-    🌿 ECOSYSTEM: <tspan fill="#4ade80" font-weight="bold">HEALTHY</tspan> | CANOPY: <tspan fill="#ffffff" font-weight="bold">112 TREES</tspan>
+    🌿 ECOSYSTEM: <tspan fill="#4ade80" font-weight="bold">HEALTHY</tspan> | CANOPY: <tspan fill="#ffffff" font-weight="bold">113 TREES</tspan>
   </text>
 
   <!-- Weekday Labels -->
@@ -1367,6 +1367,9 @@
       <!-- Upper Tier -->
       <polygon points="845.5,90 842.5,94 848.5,94" fill="#22c55e"/>
       <circle cx="845.5" cy="90.5" r="0.9" fill="#86efac"/>
+    
+      <rect x="840" y="105" width="11" height="11" rx="2" fill="#161b22" stroke="#21262d" stroke-width="0.8"/>
+      <circle cx="845.5" cy="110.5" r="1" fill="#165b38" opacity="0.6"/>
     
   </g>
 
