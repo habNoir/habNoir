@@ -63,11 +63,11 @@
 <!-- REPOS-LIST:START -->
 | 📦 Project / Repository | 📝 Focus / Description | ⚡ Primary Tech | ⭐ Stars | 🕒 Last Push |
 | :--- | :--- | :---: | :---: | :---: |
-| **[`habNoir / marimo`](https://github.com/habNoir/marimo)** | High-performance WhatsApp Multi-Device bot built on elaina-baileys with SQLite WAL persistence, zero-queue concurrency, hot reload, HD downloaders, adaptive stickers, integrated user/chat access control, and non-root call debugging. | 🟨 JavaScript | `★ 3` | `9h ago` |
-| **[`habNoir / device_tree_cn7c`](https://github.com/habNoir/device_tree_cn7c)** | Full Android 16 Device Tree for TECNO CAMON 50 Pro 5G & Ultra 5G (TECNO-CN7c / mt6878 \| Firmware: CN7c-16.3.0.160SP03(OP005PF001M1) \| All Variants 8/256GB, 12/256GB, 12/512GB) \| Maintainer: habNoir | `Makefile` | `—` | `8d ago` |
-| **[`habNoir / habNoir-Clean`](https://github.com/habNoir/habNoir-Clean)** | Pembersih cache bertahap & folder sampah 3 lapis Android 12-17 (100% offline, 0 internet permission, ~2.56 MB, GPL-3.0-or-later) | 🟣 Kotlin | `★ 1` | `12d ago` |
-| **[`habNoir / Porto`](https://github.com/habNoir/Porto)** | Bespoke Portfolio of habNoir (Alwahab Dzulikroom Butudoka) — Next.js 16, React 19, TypeScript, Tailwind CSS v4 | 🔷 TypeScript | `—` | `13d ago` |
-| **[`habNoir / vibe-motion-lyrics`](https://github.com/habNoir/vibe-motion-lyrics)** | 16:9 VS Code kinetic typography lyrics video studio with auto-sync AI backend (React JS + Vite) | `HTML` | `—` | `16d ago` |
+| **[`habNoir / marimo`](https://github.com/habNoir/marimo)** | High-performance WhatsApp Multi-Device bot built on elaina-baileys with SQLite WAL persistence, zero-queue concurrency, hot reload, HD downloaders, adaptive stickers, integrated user/chat access control, and non-root call debugging. | 🟨 JavaScript | `★ 3` | `1d ago` |
+| **[`habNoir / device_tree_cn7c`](https://github.com/habNoir/device_tree_cn7c)** | Full Android 16 Device Tree for TECNO CAMON 50 Pro 5G & Ultra 5G (TECNO-CN7c / mt6878 \| Firmware: CN7c-16.3.0.160SP03(OP005PF001M1) \| All Variants 8/256GB, 12/256GB, 12/512GB) \| Maintainer: habNoir | `Makefile` | `—` | `9d ago` |
+| **[`habNoir / habNoir-Clean`](https://github.com/habNoir/habNoir-Clean)** | Pembersih cache bertahap & folder sampah 3 lapis Android 12-17 (100% offline, 0 internet permission, ~2.56 MB, GPL-3.0-or-later) | 🟣 Kotlin | `★ 1` | `13d ago` |
+| **[`habNoir / Porto`](https://github.com/habNoir/Porto)** | Bespoke Portfolio of habNoir (Alwahab Dzulikroom Butudoka) — Next.js 16, React 19, TypeScript, Tailwind CSS v4 | 🔷 TypeScript | `—` | `14d ago` |
+| **[`habNoir / vibe-motion-lyrics`](https://github.com/habNoir/vibe-motion-lyrics)** | 16:9 VS Code kinetic typography lyrics video studio with auto-sync AI backend (React JS + Vite) | `HTML` | `—` | `17d ago` |
 | **[`habNoir / NotAFK-HAB`](https://github.com/habNoir/NotAFK-HAB)** | *No description provided* | 🔵 C++ | `—` | `6mo ago` |
 
 <!-- REPOS-LIST:END -->
