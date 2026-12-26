@@ -43,7 +43,7 @@
 
   <!-- Telemetry Meta -->
   <text x="935" y="22" text-anchor="end" font-size="10" fill="#6ee7b7">
-    🌿 3D VOXEL GROVE // <tspan fill="#f0fdf4" font-weight="bold">195 COMMITS PLANTED</tspan>
+    🌿 3D VOXEL GROVE // <tspan fill="#f0fdf4" font-weight="bold">196 COMMITS PLANTED</tspan>
   </text>
 
   <!-- 3D Voxel Blocks & Trees -->
@@ -353,7 +353,7 @@
         <polygon points="783.2,352.0 778.2,359.0 788.2,359.0" fill="#16a34a"/>
         <polygon points="783.2,347.0 779.7,354.0 786.7,354.0" fill="#22c55e"/>
         <circle cx="783.2" cy="348.0" r="1.5" fill="#86efac"/>
-      </g>
+      </g><g class="iso-block" ><polygon points="785.4,411.2 797.4,418.0 797.4,422.0 785.4,415.2" fill="#0d1117" /><polygon points="797.4,418.0 809.4,411.2 809.4,415.2 797.4,422.0" fill="#12161d" /><polygon points="797.4,404.4 809.4,411.2 797.4,418.0 785.4,411.2" fill="#161b22" stroke="#21262d" stroke-width="0.5" /><circle cx="797.4" cy="411.2" r="1.2" fill="#165b38" opacity="0.6"/></g>
   </g>
 
   <!-- Bottom Legend Bar -->
