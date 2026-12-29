@@ -68,7 +68,7 @@
 | **[`habNoir / device_tree_cn7c`](https://github.com/habNoir/device_tree_cn7c)** | Full Android 16 Device Tree for TECNO CAMON 50 Pro 5G & Ultra 5G (TECNO-CN7c / mt6878 \| Firmware: CN7c-16.3.0.160SP03(OP005PF001M1) \| All Variants 8/256GB, 12/256GB, 12/512GB) \| Maintainer: habNoir | `Makefile` | `★ 2` | `1mo ago` |
 | **[`habNoir / habNoir-Clean`](https://github.com/habNoir/habNoir-Clean)** | Pembersih cache bertahap & folder sampah 3 lapis Android 12-17 (100% offline, 0 internet permission, ~2.56 MB, GPL-3.0-or-later) | 🟣 Kotlin | `★ 1` | `1mo ago` |
 | **[`habNoir / vibe-motion-lyrics`](https://github.com/habNoir/vibe-motion-lyrics)** | 16:9 VS Code kinetic typography lyrics video studio with auto-sync AI backend (React JS + Vite) | `HTML` | `—` | `1mo ago` |
-| **[`habNoir / NotAFK-HAB`](https://github.com/habNoir/NotAFK-HAB)** | *No description provided* | 🔵 C++ | `—` | `6mo ago` |
+| **[`habNoir / NotAFK-HAB`](https://github.com/habNoir/NotAFK-HAB)** | *No description provided* | 🔵 C++ | `—` | `7mo ago` |
 
 <!-- REPOS-LIST:END -->
 
